@@ -22,6 +22,11 @@ for user in login_log:
     if not check_lock:
         print(f"{user_name}: Locked, Attempts: {attempts[user_name]}")
 
+print("========== SUMMARY ==========")
+print(f"Username: Attempts")
+for key,value in attempts.items():
+    print(f"{key}: {value}")
+
 
 
 
